@@ -1,2 +1,2 @@
-# mpl
-Showcase website
+# MPL
+Static website
