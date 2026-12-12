@@ -60,6 +60,18 @@
     transition:color .2s ease;
   }
   nav a:hover{color:var(--caramel);}
+  nav .nav-short{display:none;}
+  @media (max-width:560px){
+    nav{
+      flex-wrap:wrap;
+      gap:6px 16px;
+      padding:12px 10px;
+      font-size:12px;
+      letter-spacing:.05em;
+    }
+    nav .nav-long{display:none;}
+    nav .nav-short{display:inline;}
+  }
 
   /* ---------- shared section shell ---------- */
   section{
@@ -315,9 +327,9 @@
 
 <nav>
   <a href="#programme">Programme</a>
-  <a href="#lieu">Le lieu</a>
-  <a href="#rsvp">Votre réponse</a>
-  <a href="#infos">Infos &amp; contacts</a>
+  <a href="#lieu"><span class="nav-long">Le lieu</span><span class="nav-short">Lieu</span></a>
+  <a href="#rsvp"><span class="nav-long">Votre réponse</span><span class="nav-short">Réponse</span></a>
+  <a href="#infos"><span class="nav-long">Infos &amp; contacts</span><span class="nav-short">Infos</span></a>
 </nav>
 
 <section class="hero">
@@ -348,7 +360,10 @@
     <div class="divider"><span class="dot"></span><span class="line"></span><span class="dot"></span></div>
     <div class="card">
       <div class="timeline-row">
-        <span class="time">16h</span><span class="bullet"></span><span class="label">Cérémonie</span>
+        <span class="time">15h</span><span class="bullet"></span><span class="label">Verre de bienvenue</span>
+      </div>
+      <div class="timeline-row">
+        <span class="time">15h30</span><span class="bullet"></span><span class="label">Cérémonie</span>
       </div>
       <div class="timeline-row">
         <span class="time">17h30</span><span class="bullet"></span><span class="label">Cocktail</span>
@@ -451,7 +466,6 @@
 
 <footer>
   <span class="script">Lucas &amp; Paloma</span>
-  Avec toute notre impatience de vous retrouver.
 </footer>
 
 <script>
